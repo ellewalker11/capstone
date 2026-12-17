@@ -1,0 +1,152 @@
+* {
+      box-sizing: border-box;
+}
+
+body {
+      font-family: "Chicle", sans-serif;
+      margin: 0;
+      background-color: rgb(241, 240, 178);
+}
+
+header {
+      background-color: #84bee6;
+      padding: 1rem 10px;
+}
+
+header span {
+      color: #0099ff;
+      font-size: 2.6rem;
+      font-weight: 800;
+
+}
+
+
+nav {
+      color: rgb(241, 240, 178);
+      margin: 0;
+}
+
+nav ul {
+      margin: 0;
+      list-style-type: none;
+      padding: 10px 10px;
+
+      display: flex;
+}
+
+nav li {
+      padding: 8px;
+}
+
+nav a {
+      padding: .83rem 1rem;
+      display: block;
+      text-decoration: none;
+      color: rgb(241, 240, 178);
+      font-weight: 700;
+      font-size: 1.1rem;
+      background-color: rgb (241, 240, 178);
+      color: #937fc2;
+}
+
+nav li a:hover {
+      color: #0099ff;
+}
+
+nav li.active a {
+      background-color: #0099ff;
+      color: rgb(241, 240, 178);
+}
+
+main {
+      padding: #84bee6 1rem 10px;
+
+}
+
+main h1 {
+      color: #0099ff;
+}
+
+main h2 {
+      color: #0099ff
+}
+
+main p {
+      margin: 0;
+      color: #0099ff;
+}
+
+main ol {
+      padding: .5rem 30px;
+      
+}
+
+main dl {
+      background-color: #84bee6;
+}
+
+main dl dt {
+      color: #B40412;
+      font-weight: 700;
+      margin-top: 1rem;
+}
+
+main dl dd {
+      color: #024873;
+      font-size: .9rem;
+      margin-left: 20px;
+}
+
+main ul {
+      list-style-type: circle;
+}
+
+main ul li {
+      line-height: 125%;
+      margin-bottom: .5rem;
+      font-size: .9rem;
+
+}
+
+main strong {
+      font-weight: 700;
+      color: black;
+}
+
+main em {
+      font-weight: 300;
+}
+
+main address {
+      font-style: normal;
+      background-color: #F2B705;
+      padding: .5rem;
+      border-radius: 10px;
+      border: 10px dashed #024873
+}
+
+main a {
+      color: #024873;
+}
+
+main a:hover {
+      color: #B40412;
+}
+
+.gallery {
+      display: flex;
+      flex-wrap: wrap;
+}
+
+footer {
+      background-color: #84bee6;
+      text-align: center;
+      padding: 1rem 0;
+}
+
+footer p {
+      margin: 0;
+      font-size: .8rem;
+      color: #333;
+      letter-spacing: 3px;
+}
